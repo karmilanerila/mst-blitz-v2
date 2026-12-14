@@ -32,4 +32,6 @@ when the graph is disconnected, to `/output/<id>.out` (or
 
 MIT. See [LICENSE](LICENSE).
 
+Bounty: https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+
 Built for [make.fun](https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?ref=h379tqrk).
